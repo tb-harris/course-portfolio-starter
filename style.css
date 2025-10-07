@@ -170,32 +170,6 @@ main {
     font-size: 0.95rem;
     font-weight: 500;
     cursor: pointer;
-    transition: background 0.2s, color 0.2s;
-}
-
-.course-actions .edit-btn,
-.course-actions button.edit-btn {
-    background-color: #e6fffa;
-    color: #234e52;
-    border: 1px solid #81e6d9;
-}
-
-.course-actions .edit-btn:hover,
-.course-actions button.edit-btn:hover {
-    background-color: #b2f5ea;
-}
-
-.course-actions .delete-btn,
-.course-actions button.delete-btn {
-    background-color: #fff5f5;
-    color: #c53030;
-    border: 1px solid #feb2b2;
-}
-
-.course-actions .delete-btn:hover,
-.course-actions button.delete-btn:hover {
-    background-color: #feb2b2;
-    color: #fff;
 }
 
 /* Responsive design */
